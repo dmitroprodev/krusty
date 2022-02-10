@@ -1,6 +1,10 @@
 # Changelog
 
+## v1.0.0 - 2022-02-10
+* stable marshalling: string, bytes, vec
+* kotlin wrapper API frozen (filter, roundTrip)
+* used in production for image processing
+* minimum Android API 21, Rust 1.56+
+
 ## v0.1.0 - 2020-05-05
-* gen: first codegen pass (fn scan, C header, Kotlin)
-* strings: str_from_utf8 / str_take / free_str
-* bytes: vec_to_raw / bytes_to_vec
+* first codegen pass, string/bytes FFI
